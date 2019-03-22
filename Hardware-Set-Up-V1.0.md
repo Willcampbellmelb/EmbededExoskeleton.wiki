@@ -6,7 +6,6 @@
 
 ## Software
 ### Local
-* (MAYBE) Debian 8.11 (https://www.debian.org/releases/jessie/debian-installer/)
 * Debian Stretch 9.8 (https://www.debian.org/releases/stretch/)
 *Virtual Box (https://www.virtualbox.org/)
 
