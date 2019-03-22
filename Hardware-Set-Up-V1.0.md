@@ -28,3 +28,5 @@
     *  Disconnect the BBB and start the virtual machine
     *  Once the virtual machine is running and fully logged in, reconnect the BBB
     *  
+
+## Connecting BBB to WiFi
