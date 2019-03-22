@@ -8,5 +8,5 @@
 
 * In virtual box, Devices>Insert Guest Additions CD Image. This installs guest additions for expanded functionality. 
 * In virtual box, Settings>Shared Folders, add the folder you would like to share between host and guest. 
-* From a terminal in guest, run `sudo adduser xxxxxxx vboxsf`. 
+* From a terminal in guest, run `sudo adduser <username> vboxsf`. 
 * Restart virtual box.
