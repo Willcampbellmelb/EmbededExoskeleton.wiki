@@ -11,13 +11,15 @@
 
 ## Create Local Desktop workbench
 1. Install virtual box on a local machine and make an instance of Debian 9.8
-    *  Download virtual box.
+    *  Download virtual box: [Virtual box](www.virtualbox.org)
     *  Make a new virtual machine with Memory settings:
     *  Download Debian 9.8 netinst CD image for amd64 and mount for a virtual machine.
     *  To mount follow these steps.
     *  Click run and follow Debian install instructions
-## Connecting to the BBB through the Virtual Machine
+
 2. 
+## Connecting to the BBB through the Virtual Machine
+1. 
     *  Download and install the VirtualBox 6.0.4 Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
     *  Plug in the BBB
     *  With the BBB plugged in, go to settings > ports > usb
