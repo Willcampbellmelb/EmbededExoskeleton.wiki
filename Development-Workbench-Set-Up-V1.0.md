@@ -96,10 +96,11 @@ user@desktop:~$ ./testcross
 ### Setting up VirtualBox to enable USB ethernet connection to BBB.
 * Download and install the VirtualBox Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
 * Under VirtualBox Settings > Network > Adapter, Enable Network Adapter and select NAT. Now launch the VM and check that you have internet access.  
-* Shutdown the VM and make sure that the BBB is physically disconnected from your computer. 
+* Shutdown the VM. 
 * In VirtualBox go to settings > ports > usb. For windows this will be settings > USB
 * Select USB 3.0 (xHCI) Controller, or USB 2.0 if you are using a  2.0 port on your computer. 
-* Select "add new USB filter" and select the BBB. Keep the default settings. Make sure that the new filter is ticked.
+* Select "add new USB filter" and select the BBB (you may need to connect the BBB for it to show up in the list). Keep default settings and make sure that the new filter is ticked.
+* Physically disconnect the BBB from your computer
 * Start the VM and connect the BBB to the USB port. After a small delay, the BBB should show up in the guest OS. 
 * The network adapter should be changed to USB ethernet in the guest OS. In Debian this can done through Settings > Network > USB Ethernet, toggle ON button. 
 * You should now be able to SSH into BBB using 'ssh root@192.168.7.2'
