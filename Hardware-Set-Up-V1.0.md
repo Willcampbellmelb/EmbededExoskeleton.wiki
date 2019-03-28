@@ -29,13 +29,15 @@
     * Choose “Devices”->”Insert Guest Additions CD image…”
     * If this does not work follow the bellow code.
 
-`user@debian:~$ su -
+```linux
+user@debian:~$ su -
 root@debian:~# apt-get update
 root@debian:~# apt-get install build-essential module-assistant
 root@debian:~# m-a prepare
 root@debian:~# cd /media/cdrom
 root@debian:~# sh ./VBoxLinuxAdditions.run
-root@debian:~# reboot`
+root@debian:~# reboot
+```
 
 
 
