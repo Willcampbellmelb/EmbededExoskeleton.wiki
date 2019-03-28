@@ -100,7 +100,7 @@ user@desktop:~$ ./testcross
     *  Once the virtual machine is running and fully logged in, reconnect the BBB
     *  
 
-## Connecting BBB to WiFi
+## Connecting BBB to WiFi (Our BBB doesn't have WiFi module)
 
 * Run `connmanctl technologies` on the BBB root to see current wireless status.
 * `sudo connmanctl`
