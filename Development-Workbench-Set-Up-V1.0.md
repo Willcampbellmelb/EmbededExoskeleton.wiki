@@ -103,7 +103,7 @@ user@desktop:~$ ./testcross
 * Physically disconnect the BBB from your computer
 * Start the VM and connect the BBB to the USB port. After a small delay, the BBB should show up in the guest OS. 
 * The network adapter should be changed to USB ethernet in the guest OS. In Debian this can done through Settings > Network > USB Ethernet, toggle ON button. 
-* You should now be able to SSH into BBB using 'ssh root@192.168.7.2'
+* You should now be able to SSH into BBB using `ssh root@192.168.7.2`
 
 ## Connecting BBB to WiFi
 Not all versions of BBB have a WiFi module.
