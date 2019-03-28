@@ -27,7 +27,7 @@
 2. Enable Debian utilities for development.
 * Guest additions.
 * On the Virtual box menu Choose “Devices”->”Insert Guest Additions CD image…”
-    * If this does not work follow the below code.
+    * If this does not automatically run then follow the below code.
 
 ```linux
 user@debian:~$ su -
