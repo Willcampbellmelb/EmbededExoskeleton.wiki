@@ -43,7 +43,8 @@ root@debian:~# reboot
 user@debian:~$ su -
 root@debian:~# apt-get install sudo
 root@debian:~# visudo
---> Under visduo -> User priveledge specifications -> add your user as:_your_username ALL=(ALL:ALL) ALL
+--> Under visduo -> User priveledge specifications 
+-> add your user as:_your_username ALL=(ALL:ALL) ALL
 ```
 ## Setting up cross-compilation tool chain
 1. Using cross-toolchain repository install armhf package
