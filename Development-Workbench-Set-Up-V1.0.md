@@ -87,6 +87,24 @@ user@desktop:~$ ./testcross
 *Return should print:`Hello, From amrhf architecture!`
 5. Set up Multiarch cross-compliation with third-party libraries
 *
+
+## Connecting to the BBB through the Virtual Machine
+### Setting up BBB outside VM. 
+First step is to install BBB drivers on your computer (host OS) and check that you can SSH into the BBB.  
+    *  Full shutdown VirtualBox and plug the BBB in to the host computer's USB. It should show up as a USB drive. 
+    *  Install the correct BBB drivers for your host OS. These can be obtained from the http://beagleboard.org/getting-started. Note: The drivers stored in the BBB USB drive maybe outdated. 
+    *  Download and install the VirtualBox Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
+    *  Under VirtualBox Settings>Network>Adapter, Enable Network Adapter and select NAT. Now launch the VM and check that you have internet access.  
+    * 
+    *  With the BBB plugged in, go to settings > ports > usb
+    *  Select USB 3.0 (xHCI) Controller
+    *  Select "add new USB filter" and select the BBB
+    *  Double click on the BBB entry and delete all entries except for "Name", "Vendor ID" and "Product ID" and change "remote" to "Any"
+    *  In settings navigate to Network and change the Type from NAT to Bridge Adapter
+    *  Disconnect the BBB and start the virtual machine
+    *  Once the virtual machine is running and fully logged in, reconnect the BBB
+    *  
+
 ## Connecting to the BBB through the Virtual Machine
 1. 
     *  Download and install the VirtualBox 6.0.4 Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
