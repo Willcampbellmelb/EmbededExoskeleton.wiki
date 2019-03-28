@@ -63,7 +63,7 @@ user@desktop:~$ sudo dpkg --add-architecture armhf
 user@desktop:~$ dpkg --print-foreign-architectures
 armhf ”
 ```
-* Check for success with: `user@desktop:~$ sudo apt update'
+* Check for success with: `user@desktop:~$ sudo apt update`
 * Return should have several packages ending in `armhf Packages` if not try again.
 
 4. Test toolchain compiles and runs under emulator.
@@ -74,16 +74,17 @@ using namespace std;
 
 int main() 
 {
-    cout << "Hello, World!";
+    cout << "Hello, From amrhf architecture!";
     return 0;
 }
 ```
-!Save file to desktop
+*Save file to desktop
 * Attempt to compile with -static to statically build the executable.
 ```linux
 user@desktop:~$ arm-linux-gnuabihf-g++ -static testcross.cpp -o testcross
 user@desktop:~$ ./testcross
 ```
+*Return should print:`Hello, From amrhf architecture!`
 ## Connecting to the BBB through the Virtual Machine
 1. 
     *  Download and install the VirtualBox 6.0.4 Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
