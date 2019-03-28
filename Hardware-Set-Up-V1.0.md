@@ -54,7 +54,19 @@ root@debian:~# visudo
 * Return should be: ``“COLLECT_GCC=arm-linux-gnueabihf-g++ …
 Thread model: posix
 gcc version 6.3.0 20170516 (Debian 6.3.0-18) ”``
+3. EMULATOR
+4. Test toolchain compiles.
+* `nano testcross.cpp`
+```cpp
+#include <iostream>
+using namespace std;
 
+int main() 
+{
+    cout << "Hello, World!";
+    return 0;
+}
+```
 
 ## Connecting to the BBB through the Virtual Machine
 1. 
