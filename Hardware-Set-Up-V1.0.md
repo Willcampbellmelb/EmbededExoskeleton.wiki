@@ -28,6 +28,7 @@
 *  Guest additions.
     * Choose “Devices”->”Insert Guest Additions CD image…”
     * If this does not work follow the bellow code.
+
 `user@debian:~$ su -
 root@debian:~# apt-get update
 root@debian:~# apt-get install build-essential module-assistant
