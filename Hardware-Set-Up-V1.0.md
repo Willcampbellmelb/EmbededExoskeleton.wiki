@@ -6,18 +6,38 @@
 
 ## Software
 ### Local
-* Debian Stretch 9.8 (https://www.debian.org/releases/stretch/)
-*Virtual Box (https://www.virtualbox.org/)
+* Linux OS: [Debian Stretch](https://www.debian.org/releases/stretch/)(
+* Virtual Environment: [Virtual Box](https://www.virtualbox.org/)
 
 ## Create Local Desktop workbench
 1. Install virtual box on a local machine and make an instance of Debian 9.8
     *  Download virtual box: [Virtual box](www.virtualbox.org)
-    *  Make a new virtual machine with Memory settings:
+    *  Make a new virtual machine for a Linux Debian distribution with Memory settings:
+    *  Make sure to give enough video memory(~70mb)
     *  Download Debian 9.8 netinst CD image for amd64 and mount for a virtual machine.
     *  To mount follow these steps.
-    *  Click run and follow Debian install instructions
+            * From the VBOX details window of your created Virtual Machine click the settings icon.
+            * Under the storage icon, you should see Controller: IDE in the left side of the screen. Click on the Empty disk below it.
+            * Attributes -> Optical drive: click the disk icon: Chose Virtual Optical Disk -> select the 9.8 netinst CD image.
+            *Click Ok
+    * Click Start and follow Debian install instructions, use any GUI you wish, this project follows a GNOME installation.
 
-2. 
+    * Once installed reboot and make sure the system boots, if you see a "No boot device" eject the install disk and try again.
+
+2. Enable Debian utilities for development.
+*  Guest additions.
+    * Choose “Devices”->”Insert Guest Additions CD image…”
+    * If this does not work follow the bellow code.
+`user@debian:~$ su -
+root@debian:~# apt-get update
+root@debian:~# apt-get install build-essential module-assistant
+root@debian:~# m-a prepare
+root@debian:~# cd /media/cdrom
+root@debian:~# sh ./VBoxLinuxAdditions.run
+root@debian:~# reboot`
+
+
+
 ## Connecting to the BBB through the Virtual Machine
 1. 
     *  Download and install the VirtualBox 6.0.4 Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
