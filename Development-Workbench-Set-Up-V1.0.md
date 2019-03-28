@@ -95,26 +95,14 @@ user@desktop:~$ ./testcross
 * If the drivers were installed correctly, you should be able to remote login to the BBB ('root@192.168.7.2') using Putty (Win) or SSH (linux/mac).
 ### Setting up VirtualBox to enable USB ethernet connection to BBB.
 * Download and install the VirtualBox Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
-* Under VirtualBox Settings>Network>Adapter, Enable Network Adapter and select NAT. Now launch the VM and check that you have internet access.  
+* Under VirtualBox Settings > Network > Adapter, Enable Network Adapter and select NAT. Now launch the VM and check that you have internet access.  
 * Shutdown the VM and make sure that the BBB is physically disconnected from your computer. 
 * In VirtualBox go to settings > ports > usb. For windows this will be settings > USB
 * Select USB 3.0 (xHCI) Controller, or USB 2.0 if you are using a  2.0 port on your computer. 
 * Select "add new USB filter" and select the BBB. Keep the default settings. Make sure that the new filter is ticked.
 * Start the VM and connect the BBB to the USB port. After a small delay, the BBB should show up in the guest OS. 
-* The network adapter should be changed to USB ethernet in the guest OS. In Debian this can done through Settings>Network>USB Ethernet
-
-## Connecting to the BBB through the Virtual Machine
-1. 
-    *  Download and install the VirtualBox 6.0.4 Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
-    *  Plug in the BBB
-    *  With the BBB plugged in, go to settings > ports > usb
-    *  Select USB 3.0 (xHCI) Controller
-    *  Select "add new USB filter" and select the BBB
-    *  Double click on the BBB entry and delete all entries except for "Name", "Vendor ID" and "Product ID" ands change "remote" to "Any"
-    *  In settings navigate to Network and change the Type from NAT to Bridge Adapter
-    *  Disconnect the BBB and start the virtual machine
-    *  Once the virtual machine is running and fully logged in, reconnect the BBB
-    *  
+* The network adapter should be changed to USB ethernet in the guest OS. In Debian this can done through Settings > Network > USB Ethernet, toggle ON button. 
+* You should now be able to SSH into BBB using 'ssh root@192.168.7.2'
 
 ## Connecting BBB to WiFi
 Not all versions of BBB have a WiFi module.
