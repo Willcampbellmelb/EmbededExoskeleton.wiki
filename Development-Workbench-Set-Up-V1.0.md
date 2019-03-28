@@ -89,10 +89,11 @@ user@desktop:~$ ./testcross
 *
 
 ## Connecting to the BBB through the Virtual Machine
-### Setting up BBB outside VM. 
-First step is to install BBB drivers on your computer (host OS) and check that you can SSH into the BBB.  
+### Setting up BBB outside VM (To be done first).
 * Full shutdown VirtualBox and plug the BBB in to the host computer's USB. It should show up as a USB drive. 
 * Install the correct BBB drivers for your host OS. These can be obtained from the http://beagleboard.org/getting-started. Note: The drivers stored in the BBB USB drive maybe outdated. 
+* If the drivers were installed correctly, you should be able to SSH into the BBB using Putty or SSH command on linux/mac.
+`ssh root@192.168.7.2`
 * Download and install the VirtualBox Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
 * Under VirtualBox Settings>Network>Adapter, Enable Network Adapter and select NAT. Now launch the VM and check that you have internet access.  
 * With the BBB plugged in, go to settings > ports > usb
