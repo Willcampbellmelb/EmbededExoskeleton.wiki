@@ -78,13 +78,15 @@ int main()
     return 0;
 }
 ```
-*Save file to desktop
+*Save the file to the desktop
 * Attempt to compile with -static to statically build the executable.
 ```linux
 user@desktop:~$ arm-linux-gnuabihf-g++ -static testcross.cpp -o testcross
 user@desktop:~$ ./testcross
 ```
 *Return should print:`Hello, From amrhf architecture!`
+5. Set up Multiarch cross-compliation with third-party libraries
+*
 ## Connecting to the BBB through the Virtual Machine
 1. 
     *  Download and install the VirtualBox 6.0.4 Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
@@ -112,3 +114,5 @@ user@desktop:~$ ./testcross
 * Note that the BBB Wifi IP should belong to the Wifi subnet and is different from 192.168.7.2 that is used to connect to BBB over USB. 
 
 ## Cross compiling on the BBB
+
+## Eclipse cross compilation and Remote System Explorer (RSE)
