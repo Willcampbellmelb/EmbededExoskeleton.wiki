@@ -92,7 +92,7 @@ user@desktop:~$ ./testcross
 ### Setting up BBB outside VM (To be done first).
 * Fully shutdown VirtualBox and plug the BBB in to the host computer's USB. It should show up as a USB drive. 
 * Install the correct BBB drivers for your host OS. These can be obtained from the http://beagleboard.org/getting-started. Note: The drivers stored in the BBB USB drive maybe outdated. 
-* If the drivers were installed correctly, you should be able to remote login to the BBB ('root@192.168.7.2') using Putty (Win) or SSH (linux/mac).
+* If the drivers were installed correctly, you should be able to remote login to the BBB (root@192.168.7.2) using Putty (Win) or SSH (linux/mac).
 ### Setting up VirtualBox to enable USB ethernet connection to BBB.
 * Download and install the VirtualBox Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
 * Under VirtualBox Settings > Network > Adapter, Enable Network Adapter and select NAT. Now launch the VM and check that you have internet access.  
