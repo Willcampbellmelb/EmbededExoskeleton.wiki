@@ -78,13 +78,13 @@ int main()
     return 0;
 }
 ```
-*Save the file to the desktop
+* Save the file to the desktop
 * Attempt to compile with -static to statically build the executable.
 ```linux
 user@desktop:~$ arm-linux-gnuabihf-g++ -static testcross.cpp -o testcross
 user@desktop:~$ ./testcross
 ```
-*Return should print:`Hello, From amrhf architecture!`
+* Return should print:`Hello, From amrhf architecture!`
 5. Set up Multiarch cross-compliation with third-party libraries
 *
 
