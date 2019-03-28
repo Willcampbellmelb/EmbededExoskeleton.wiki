@@ -25,9 +25,9 @@
     * Once installed reboot and make sure the system boots, if you see a "No boot device" eject the install disk and try again.
 
 2. Enable Debian utilities for development.
-*  Guest additions.
-    * Choose “Devices”->”Insert Guest Additions CD image…”
-    * If this does not work follow the bellow code.
+* Guest additions.
+* Choose “Devices”->”Insert Guest Additions CD image…”
+    * If this does not work follow the below code.
 
 ```linux
 user@debian:~$ su -
@@ -38,7 +38,22 @@ root@debian:~# cd /media/cdrom
 root@debian:~# sh ./VBoxLinuxAdditions.run
 root@debian:~# reboot
 ```
-
+* Enable sudo
+```linux
+user@debian:~$ su -
+root@debian:~# apt-get install sudo
+root@debian:~# visudo
+--> Under visduo -> User priveledge specifications -> add your user as:_your_username ALL=(ALL:ALL) ALL
+```
+## Setting up cross-compilation tool chain
+1. Using cross-toolchain repository install armhf package
+   ```apt-cache search cross-build-essential
+      sudo apt install crossbuild-essential-armhf
+   ``` 
+2. Test installation by calling it directly: `arm-linux-gnueabihf-g++ -v`
+* Return should be: ``“COLLECT_GCC=arm-linux-gnueabihf-g++ …
+Thread model: posix
+gcc version 6.3.0 20170516 (Debian 6.3.0-18) ”``
 
 
 ## Connecting to the BBB through the Virtual Machine
