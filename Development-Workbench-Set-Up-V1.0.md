@@ -2,7 +2,7 @@
 
 ## Hardware
 * BeagleBone black
-
+* Mac or windows computer (Mac prefered)
 
 ## Software
 ### Local
@@ -26,7 +26,7 @@
 
 2. Enable Debian utilities for development.
 * Guest additions.
-* Choose “Devices”->”Insert Guest Additions CD image…”
+* On the Virtual box menu Choose “Devices”->”Insert Guest Additions CD image…”
     * If this does not work follow the below code.
 
 ```linux
@@ -52,11 +52,21 @@ root@debian:~# visudo
       sudo apt install crossbuild-essential-armhf
    ``` 
 2. Test installation by calling it directly: `arm-linux-gnueabihf-g++ -v`
-* Return should be: ``“COLLECT_GCC=arm-linux-gnueabihf-g++ …
+* Return should be: ```“COLLECT_GCC=arm-linux-gnueabihf-g++ …
 Thread model: posix
-gcc version 6.3.0 20170516 (Debian 6.3.0-18) ”``
-3. EMULATOR
-4. Test toolchain compiles.
+gcc version 6.3.0 20170516 (Debian 6.3.0-18) ”```
+3. Emulate armhf architecture with QEMU
+* `sudo apt install qemu-user-static`
+* Notify dpkg (package management system) that multiple architecture packages will be on the machine.
+```linux
+user@desktop:~$ sudo dpkg --add-architecture armhf
+user@desktop:~$ dpkg --print-foreign-architectures
+armhf ”
+```
+* Check for success with: `user@desktop:~$ sudo apt update'
+* Return should have several packages ending in `armhf Packages` if not try again.
+
+4. Test toolchain compiles and runs under emulator.
 * `nano testcross.cpp`
 ```cpp
 #include <iostream>
@@ -68,7 +78,12 @@ int main()
     return 0;
 }
 ```
-
+!Save file to desktop
+* Attempt to compile with -static to statically build the executable.
+```linux
+user@desktop:~$ arm-linux-gnuabihf-g++ -static testcross.cpp -o testcross
+user@desktop:~$ ./testcross
+```
 ## Connecting to the BBB through the Virtual Machine
 1. 
     *  Download and install the VirtualBox 6.0.4 Oracle VM VirtualBox Extension Pack (https://www.virtualbox.org/wiki/Downloads)
