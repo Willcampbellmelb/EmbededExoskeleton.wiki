@@ -8,6 +8,7 @@
 ### Local
 * Linux OS: [Debian Stretch](https://www.debian.org/releases/stretch/)(
 * Virtual Environment: [Virtual Box](https://www.virtualbox.org/)
+* Eclipse IDE: 
 
 ## Create Local Desktop workbench
 1. Install virtual box on a local machine and make an instance of Debian 9.8
@@ -87,6 +88,24 @@ user@desktop:~$ ./testcross
 * Return should print:`Hello, From amrhf architecture!`
 5. Set up Multiarch cross-compliation with third-party libraries
 *
+
+
+## Install development software (Eclipse) and configure for cross-compilation.
+1. Install a web browser such as chrome
+*
+2. Download Eclipse Version (####)
+3. Con
+
+
+To launch Eclipse:'./eclipse &' *Note:you must be in the elipse directory (cd /ECLIPSE_PATH) before running the launch command
+
+## Configure Eclipse for Remote access (RSE)
+1. 
+
+
+## Set up remote debugging.
+1.
+
 
 ## Connecting to the BBB through the Virtual Machine (VM)
 ### Setting up BBB outside VM (To be done first).
